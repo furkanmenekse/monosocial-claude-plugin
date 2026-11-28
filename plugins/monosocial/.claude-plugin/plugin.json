@@ -1,0 +1,8 @@
+{
+  "name": "monosocial",
+  "version": "0.1.0",
+  "description": "Connects Claude to MonoSocial: brands, accounts, media import, video drafts with covers, scheduling, publishing and delivery status.",
+  "author": { "name": "Monomotions" },
+  "homepage": "https://social.monomotions.com",
+  "keywords": ["monosocial", "social media", "scheduling", "mcp"]
+}

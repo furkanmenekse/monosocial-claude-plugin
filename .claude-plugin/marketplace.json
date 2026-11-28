@@ -1,0 +1,12 @@
+{
+  "name": "monomotions",
+  "description": "Monomotions plugins for Claude Code",
+  "owner": { "name": "Monomotions" },
+  "plugins": [
+    {
+      "name": "monosocial",
+      "source": "./plugins/monosocial",
+      "description": "Prepare, schedule, publish and check MonoSocial posts from Claude"
+    }
+  ]
+}

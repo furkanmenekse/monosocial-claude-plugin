@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "monosocial": {
+      "type": "http",
+      "url": "https://social.monomotions.com/mcp",
+      "oauth": { "clientId": "monosocial-claude-code", "callbackPort": 47821 }
+    }
+  }
+}
